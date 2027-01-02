@@ -1,6 +1,5 @@
-
 import EventCard from './EventCard'
-
+ 
 const events = [
   {
     id: 1,
@@ -30,39 +29,32 @@ const events = [
     image: 'https://images.unsplash.com/photo-1593113598332-cd288d649433?w=800'
   }
 ]
-
+ 
 function Events() {
   return (
-    <section id="events" className="bg-gray-50 px-6 py-20">
-
-      <div className="mx-auto max-w-7xl">
-
-        <div className="mb-12 text-center">
-          <p className="font-semibold text-teal-700">
-            MAKE AN IMPACT
-          </p>
-
+    <section id="event-cards" className="bg-gray-50 pt-32 pb-20">
+      <div className="mx-auto max-w-7xl px-6">
+ 
+        <div className="text-center">
+          <p className="font-semibold uppercase text-teal-700">Make an impact</p>
           <h2 className="mt-3 text-4xl font-bold text-gray-900">
             Explore Volunteer Events
           </h2>
-
           <p className="mt-4 text-gray-600">
             Find opportunities and become a part of positive change.
           </p>
         </div>
-
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-
+ 
+        <div className="mt-12 grid gap-8 md:grid-cols-2 lg:grid-cols-3">
           {events.map((event) => (
             <EventCard key={event.id} event={event} />
           ))}
-
         </div>
-
+ 
       </div>
-
     </section>
   )
 }
-
+ 
 export default Events
+ 
